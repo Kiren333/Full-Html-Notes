@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starting with HTML</title>
+</head>
+<body>
+    <a href="index.html">Basics of Internet</a> &nbsp;
+    <a href="lecture2.html">Nested Lists and Tables</a> &nbsp;
+    <a href="lecture3.html">File Path in HTML</a> &nbsp;
+    <a href="lecture4.html">HTML Forms</a> &nbsp;
+    <a href="lecture5.html">HTML Media</a>
+    <h1> Chapter - 2 <br>
+        HTML - What You Need to Know</h1>
+    <img src="HTML.jpeg" alt="Htmlimg" width="640" height="360">
+    
+        <h3>What is HTML?</h3>
+        <ul>
+            <li> <b>HTML </b>means <b>HyperText Markup Language</b>.</li>
+            <li>You use it to make the content and structure of web pages.</li>
+            <li> <b>HyperText:</b> Lets you make clickable links to jump around pages.</li>
+            <li><b>Markup Language:</b> You add special "tags" to plain text to show what each part means (like a title, paragraph, or link).</li>
+        </ul>
+    
+        <h3>How Do You Write and Run HTML?</h3>
+        <ul>
+          <li>Write HTML code in files that end with .html (like index.html).</li>
+          <li>Use any text editor (like Visual Studio Code - a free code editor).</li>
+          <li>To view your work, just open the file in a web browser.</li>
+        
+        </ul>
+       
+    
+    <h2>Core Building Blocks</h2>
+    <ol>
+        <li> <h3>Headings &lt;h1&gt; to &lt;h6&gt;</h3>
+            <ul>
+                <li>Like chapter titles and sub-titles in a book.</li>
+                <li>&lt;h1&gt; is the main heading (biggest and most important), &lt;h2&gt; is a section heading under that, and so on down to &lt;h6&gt; (smallest).</li>
+                <li>Use these to give your page clear structure (helps humans and search engines).</li>
+            </ul>
+            <img src="heading-tags.jpg" alt="headingtags" width="640" height="360">
+        </li>
+        <li> <h3>Paragraphs &lt;p&gt;</h3>
+            <ul>
+                <li>Use &lt;p&gt; for regular text - just like normal paragraphs in a book.</li>
+                <li>Browsers automatically add some space before and after each paragraph.</li>
+            </ul>
+            <img src="html_element.png" alt="paragraphtag"width="640" height="360">
+        </li>
+        <li> <h3> Horizontal Rule &lt;hr&gt;</h3>
+            <ul>
+                <li>Creates a clear line across the page to show a separation between sections.</li>
+                <li>Think of this as drawing a divider between topics.</li>
+            </ul>
+            <img src="hr.png" alt="hrtag" width="640" height="360">
+        </li>
+        <li> <h3>Line Break &lt;br&gt;</h3>
+            <ul>
+                <li>Tells the browser to go to a new line (like pressing “Enter” just once).</li>
+                <li>Use for things like addresses or poems where you want single lines to break.</li>
+            </ul>
+            <img src="br.png" alt="brtag">
+        </li>
+        <li> <h3>Lists: &lt;ul&gt;,&lt;ol&gt;and&lt;li&gt;</h3>
+            <ul>
+                <li>Unordered List (&lt;ul&gt;): Bulleted list.</li>
+                <li>Ordered List (&lt;ol&gt;): Numbered list,Capital Alphabats and small alphabets are also used as a type.</li>
+                <li>Each item goes inside an &lt;li&gt; tag.</li>
+            </ul>
+            <img src="ordered-list.jpg" alt="oltag" width="640" height="360">
+            <img src="ul.png" alt="ultag" width="640" height="360">
+        </li>
+        <li> <h3>Links (Anchor Tag &lt;a&gt;) </h3>
+            <ul>
+                <li>The tag that makes hypertext - clickable links to other websites, files, or pages.</li>
+                <li>Needs an href attribute (the link destination).</li>
+                <li>Optionally, use target="_blank" to open in a new tab.</li>
+                <li><b>Example:
+                    <ul>
+                      <li>Apple <a href="https://img.lb.wbmdstatic.com/vim/live/webmd/consumer_assets/site_images/articles/health_tools/healing_foods_slideshow/1800ss_getty_rf_apples.jpg?resize=750px:*&output-quality=75" type="_blank"> see an apple </a></li>
+                      <li>Orange<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Ambersweet_oranges.jpg/1200px-Ambersweet_oranges.jpg" type="_blank"> see an Orange</a></li>
+                       <li>Mango <a href="https://5.imimg.com/data5/SELLER/Default/2023/9/344928632/OW/RQ/XC/25352890/yellow-mango.jpeg" type="_blank">see a mango</a></li>
+                    </ul>
+                </b></li>
+            </ul>
+            <img src="Anchor-Tag-in-HTML.png" alt="anchortags" width="640" height="360">
+                
+        </li>
+        <li> <h3>Images &lt;img&gt;</h3>
+            <ul>
+                <li>Use p for regular text - just like normal paragraphs in a book.</li>
+                <li>Needs a src (where the image is) and alt (text description for screen readers or if the image fails to load).</li>
+                <li><b> Example:</b> <br>
+                 <img src="na.jpeg" alt="nature" width="640" height="360" >   
+                </li>
+            </ul>
+            <img src="img.png" alt="imgtag" width="640" height="360">
+        </li>
+    </ol>
+    <h3>Important Concepts</h3>
+    <ul>
+        <li>Tags = Keywords inside angle brackets (&lt;tag&gt;). Most tags need both opening (&lt;p&gt;) and closing (&lt;/p&gt;) pairs, but some (like hr and img) don't.</li>
+        <li>Nesting - Putting tags inside other tags (like list items inside a list).</li>
+    </ul>
+    <h3>How HTML Works in the Browser</h3>
+    <ul>
+        <li>Browser reads your HTML file and uses the tags to know what each part is (titles, paragraphs, images, links, etc.).</li>
+        <li>The browser ignores extra spaces and line breaks in the code, unless told otherwise with tags like  &lt;br&gt; and &lt;pre&gt;.</li>
+    </ul>
+    <h3>More References:</h3>
+    <iframe  src="https://www.youtube.com/embed/3OTSsq9Y0P4?si=gym_uJCbjMDo0oCu" title="YouTube video player" allowfullscreen></iframe>
+</body>
+</html>

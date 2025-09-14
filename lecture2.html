@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nested Lists and Tables</title>
+</head>
+<body>
+    <a href="index.html">Basics of Internet</a> &nbsp;
+    <a href="lecture1.html">Starting with HTML</a> &nbsp;
+    <a href="lecture3.html">File Path in HTML</a> &nbsp;
+    <a href="lecture4.html">HTML Forms</a> &nbsp;
+    <a href="lecture5.html">HTML Media</a>
+    <h1>Chapter - 3 <br> Nested Lists and Tables</h1>
+    <h2>HTML: Organizing Content with Nested Lists & Tables</h2>
+    <h3>Why These Matter</h3>
+    <p>Nested lists and tables help organize complex data in neat, understandable ways—whether you're showing a menu, steps, product features, or data reports.</p>
+    <ol> 
+        <li>
+           <h3>Lists in HTML: Ordered vs Unordered</h3>
+           <ul>
+            <li>Unordered Lists (&lt;ul&gt; ): Bulleted lists where the order doesn't matter. Good for items like grocery lists.</li>
+           <li>Ordered Lists (&lt;ol&gt;): Numbered lists where order is important. Good for instructions or steps.</li>
+           </ul>
+        </li>
+        <li>
+           <h3>Nested Lists: Lists Within Lists</h3>
+           <ul>
+            <li>Nesting means putting a list inside a list item (&lt;li&gt;).</li>
+            <li>Helps create subcategories or hierarchies.</li>
+            <li>You can nest &lt;ul&gt; inside &lt;li&gt; of another &lt;ul&gt;, or &lt;ol&gt; inside &lt;li&gt; of &lt;ol&gt;, or even mix ordered and unordered inside each other. </li>
+           </ul>
+        </li>
+        <img src="Capturesd.png" alt="nestedlist" width="640" height="360">
+        <li> <h3>HTML Tables: Structuring Data in Rows & Columns</h3>
+            <ul>
+                <li>Tables group data into rows (&lt;tr&gt;) and columns (cells: headers &lt;th&gt;>, data &lt;td&gt;).</li>
+                <li>Use &lt;table&gt; to start a table.</li>
+                <li>Use &lt;thead&gt;, &lt;tbody&gt;, and &lt;tfoot&gt; to group header, body, and footer rows — helps browsers and screen readers.</li>
+            </ul>
+        </li>
+        <li> <h3> Key Table Elements</h3>
+            <ul>
+                <li>&lt;tr&gt;: Table Row — holds header or data cells.</li>
+                <li>&lt;th&gt;: Table Header — bold and centered, describes a column or row.</li>
+                <li>&lt;td&gt;: Table Data — contains the actual data.</li>
+                <li>&lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt;: Semantic grouping for accessibility.</li>
+            </ul>
+        </li>
+        <li>
+           <h3>Merging cells in Tables</h3>
+           <ul>
+            <li>colspan="N": Make a cell span across N columns.</li>
+           <li>rowspan="N": Make a cell span vertically over N rows.</li>
+           </ul>
+        </li>
+        <li>
+           <h3>Practical Examples</h3>
+           <ul>
+            <li><b>Basic Table</b> <br>
+             <img src="tb.png" alt="basictable" width="640" height="360">
+            </li><br>
+            <li><b>Table with &lt;thead&gt;, &lt;tbody&gt;, and &lt;tfoot&gt;</b><br>
+            <img src="Screenshot 2025-09-13 220044.png" alt="tablewiththeadtfoottbody">
+            </li>
+            <li><b>Merge column with colspan and row with rowspan</b><br>
+             <img src="colspanandrowspansyntax.png" alt="colsyn"> <br>
+             <img src="colspanandrowspantable.png" alt="coltab">
+            </li>
+           </ul>
+        </li>
+        <li> <h3>Best Practices for Clean & Accessible HTML</h3>
+            <ul>
+               <li>Always nest new lists inside &lt;li&gt;, never directly inside &lt;ul&gt; or &lt;ol&gt;.</li>
+               <li>Use semantic tags (&lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt;) for tables to help accessibility.</li>
+               <li>Use colspan and rowspan only when necessary.</li>
+               <li>Avoid using tables for page layout (only for data).</li>
+               <li>Indent nested elements for readability.</li>
+               <li>Add helpful attributes like scope in headers to support screen readers.</li>
+            </ul>
+        </li>
+       
+    </ol>
+    <h3>More References:</h3>
+     <iframe  src="https://www.youtube.com/embed/AJ4E1zf5tQs?si=wM0fCcH7BwugykqL" title="YouTube video player"  allowfullscreen></iframe>
+
+</body>
+</html>

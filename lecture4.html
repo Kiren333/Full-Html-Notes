@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms</title>
+</head>
+<body>
+    <a href="index.html">Basics of Internet</a> &nbsp;
+    <a href="lecture1.html">Starting with HTML</a> &nbsp;
+    <a href="lecture2.html">Nested Lists and Tables</a> &nbsp;
+    <a href="lecture3.html">File Path System</a> &nbsp;
+    <a href="lecture5.html">HTML Media</a> 
+    <h1>Chapter - 5 <br>
+    HTML Forms: Two-Way Communication on the Web  </h1>
+    <h2>Why Forms Matter</h2>
+    <ul>
+        <li>The web isn't just for reading: users need to log in, comment, search, and buy things.</li>
+        <li><b>Forms</b> make this possible by letting websites collect information from users and send it back to the server for processing.</li>
+    </ul>
+    <h2>Key Building Blocks of a Form</h2>
+    <h3>The <b>&lt;form&gt;</b> Tag</h3>
+    <ul>
+        <li>Forms are wrapped in &lt;form&gt;...&lt;/form&gt;. Everything inside is considered part of the same submission.</li>
+        <li>They often include text boxes, checkboxes, buttons, and more.</li>
+    </ul>
+    <h3>Inputs: The User's Side</h3>
+     <ul>
+        <li> <b>&lt;input&gt;</b> creates all sorts of form controls—text fields, checkboxes, radio buttons, etc.
+            <li>The type decides what each &lt;input&gt; does: type="text" (single line), <br> type="password" (hidden text), type="radio" (one out of many),<br> type="checkbox" (multiples), type="number", type="date", etc.</li>
+        </li>
+        <img src="input.png" alt="inputtype">
+     </ul>
+     <h3>Connecting Labels for Clarity</h3>
+     <ul>
+        <li> <b>&lt;label&gt;</b> tells the user what a field is for.
+            <li>Bind a label and input using for="id-of-input" (on &lt;label&gt;) and id="..."<br> (on &lt;input&gt;), so clicking the label focuses the right box and helps accessibility tools.</li>
+        </li>
+        <img src="label.png" alt="inputtype">
+     </ul>
+     <h3>The Form Submission Button</h3>
+     <ul>
+        <li>Add an “OK/Submit” by using an &lt;input type="submit"&gt; or a more flexible &lt;button type="submit"&gt;.</li>
+        <li>Everything filled out inside the form will get packaged and sent when clicked.</li>
+        <li><b>Example:</b> <br>
+            &lt;button type="submit"&gt;Send&lt;/button&gt; </li>
+     </ul>
+     <h3>The name Attribute: The Data Label</h3>
+     <ul>
+        <li>Each field should have a name value. That's how the browser labels what the user typed (“firstName=Arjun”).</li>
+        <li>The name is what the server looks for after you press submit.</li>
+        <li><b>Example:</b> <br>
+            &lt;input type="text" name="email"&gt; </li>
+     </ul>
+      <h3>Example:</h3>
+      <form action ="https://www.google.com/search">
+        <input type ="text" name ="q" placeholder ="Search on google">
+
+        <button type="Submit">Search</button>
+
+    </form>
+     <h2>Other Essentials types</h2>
+      <h3>Radio Buttons</h3>
+     <ul>
+        <li>Use to let users pick one out of many (like T-shirt size).</li>
+        <li>All related radios must have the same name, but different values and ids.</li>
+        <li><b>Example:</b> <br>
+            &lt;input type="radio" id="sizeS" name="shirtSize" value="small"&gt;
+            &lt;label for="sizeS"&gt;Small&lt;/label&gt;<br>
+            <input type="radio" id="sizeS" name="shirtSize" value="small">
+            <label for="sizeS">Small</label>
+            <input type="radio" id="sizeM" name="shirtSize" value="small">
+            <label for="sizeM">Medium</label>
+
+
+
+
+     </ul>
+      <h3>Checkboxes</h3>
+     <ul>
+        <li>Use to let users pick multiple options (pizza toppings, etc.).</li>
+        <li>Same name for all checkboxes in a group, different values and ids.</li>
+        <li><b>Example:</b> <br>
+            &lt;input type="checkbox" id="toppingsPep" name="toppings" value="pepperoni"&gt;
+            &lt;label for="toppingPep"&gt;Pepperoni&lt;/label&gt; <br>
+            <input type="checkbox" id="toppingPep" name="toppings" value="pepperoni"> <br>
+            <label for="toppingPep">Pepperoni</label>
+
+
+
+         </li>
+     </ul>
+      <h3>Textarea</h3>
+     <ul>
+        <li>Provides a big box for long-form text (like comments).</li>
+        <li><b>Example:</b> <br>
+           &lt;label for="comments"&gt;Your Comment:&lt;/label&gt;
+             &lt;textarea id="comments" name="comments" rows="4" cols="50"&gt;&lt;/textarea&gt; <br>
+           <label for="comments">Your Comment:</label> <br>
+           <textarea id="comments" name="comments" rows="4" cols="50"></textarea>
+  
+        </li>
+     </ul>
+      <h3>Dropdown (Select)</h3>
+     <ul>
+        <li>Compact menu for choosing from lots of options.</li>
+        <li><b>Example:</b> <br>
+            <img src="select.png" alt="selecttag"> <br>
+            <label for="country">Country:</label>
+            <select id="country" name="country">
+             <option value="option" selected>Select an option</option>   
+             <option value="usa">USA</option>
+             <option value="canada">Canada</option>
+             <option value="uk">UK</option>
+             <option value="australia">Australia</option>
+             <option value="india">India</option>
+        </select>
+        </li>
+            
+     </ul>
+     <h3>Special Types for Better User Experience</h3>
+     <ul> 
+        <li>type="email" for emails (adds basic validation).</li>
+        <li>type="number" with min and max for allowed ranges.</li>
+        <li>type="date" for picking a date with a calendar.</li>
+        <li>type="file" for uploads.</li>
+     </ul>
+     <h3>Common Attributes</h3>
+     <ul>
+        <li> <b>required:</b> Makes the field mandatory.</li>
+        <li><b>placeholder:</b> Greyed-out text to show what to type.</li>
+        <li><b>Example:</b>
+        &lt;input type="text" required placeholder="Your Name"&gt; <br>
+        <input type="text" required placeholder="Your Name">
+
+       </li>
+     </ul>
+     <h3>Extra Elements</h3>
+     <ul>
+        <li>&lt;fieldset&gt; wraps related fields with a box (great for groups).</li>
+        <li>&lt;legend&gt; gives a caption for the fieldset.</li>
+     </ul>
+     <h3>How Submission Works</h3>
+     <ul>
+        <li>When the user clicks Submit, the browser collects all fields with a name and sends them to a server (usually defined by the form's action).</li>
+        <li>If method="get", values go in the web address.</li>
+        <li>If method="post", values go in the message "body" (hidden from the address bar).</li>
+     </ul>
+    <h3>More References:</h3>
+    <iframe src="https://www.youtube.com/embed/a4j9R_DvZ8M?si=c-KBksMZ6C-wh8Cg" title="YouTube video player"  allowfullscreen></iframe>
+</body>
+</html>

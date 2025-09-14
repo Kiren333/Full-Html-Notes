@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full HTML Course Notes</title>
+</head>
+<body>
+    <a href="lecture1.html">Starting with HTML</a> &nbsp;
+    <a href="lecture2.html">Nested Lists and Tables</a> &nbsp;
+    <a href="lecture3.html">File Path in HTML</a> &nbsp;
+    <a href="lecture4.html">HTML Forms</a> &nbsp;
+    <a href="lecture5.html">HTML Media</a>
+    <h1> Chapter - 1  <br>Basics of Internet</h1>
+    <h2>The Big Idea</h2>
+       <p>The internet is basically a giant system that lets computers talk to each other. It didn't come from magic; it's just a bunch of smart solutions to simple problems.</p>
+     <h3>Step 1: Sharing Information</h3>
+    <ul>
+        <li><b>Problem:</b> I have a file on my computer, you want it on yours.</li>
+        <li><b>Primitive method:</b> I give you a USB. Works, but very slow.</li>
+        <li><b>Better method: </b>Connect computers with a cable and send 0s and 1s as signals.</li>
+        <li>This creates a direct link between two computers.</li>
+        <br>
+        <img src="two computers.jpeg" alt="twocomputersusbconnected" width="640" height="360">
+    </ul>
+    <h3>Step 2: Many Computers Talking</h3>
+    <ul> 
+        <li>With only 2 computers, 1 cable works.</li>
+        <li>With 100 computers, we'd need thousands of cables → impossible.</li>
+        <li>Solution: <b> A Switch</b>.
+            <ul>
+                <li>Everyone connects to the switch.</li>
+                <li>Switch decides who gets the message.</li>
+            </ul>
+        </li>
+        <li>This is a Local Network <b>(LAN)</b>.</li>
+        <br>
+        <img src="LAN.png" alt="LAN" width="640" height="360">
+    </ul>
+    <h3>Step 3: Connecting Multiple Networks</h3>
+    <ul> 
+        <li>One office has its LAN, another office has their LAN.</li>
+        <li>How do these two LANs talk?</li>
+        <li>Solution:<b>Router.</b>
+            <ul>
+                <li>Special device that connects one network to another.</li>
+                <li>It forwards messages to the right destination.</li>
+            </ul>
+        </li>
+        <li>Internet = a <b>network of networks</b>  linked by routers.</li>
+        <img src="talking-computers_8.png" alt="ROUTER" width="640" height="360">
+    </ul>
+    <h3>Step 4: Finding the Right Computer</h3>
+     <ul> 
+        <li>Millions of computers online. How do you know which one to reach?</li>
+        <li>Solution: IP Address = digital street address.
+            <ul>
+                <li>Example: 142.250.72.206 (one of Google's IPs).</li>
+            </ul>
+        </li>
+        <li>Every device has a unique address on the internet.</li>
+        <li>Routers look at the address and pass the message step by step until it reaches the destination.</li>
+        <img src="ip.jpeg" alt="IPaddress" width="640" height="360">
+    </ul>
+    <h3>Step 5: Sending Large Files Safely</h3>
+    <ul> 
+        <li>Imagine sending one huge movie in one piece:
+            <ul>
+                <li>It would block the network for others.</li>
+                <li>If a single bit gets corrupted, you'd need to resend the entire file.</li>
+            </ul>
+        </li>
+        <li>Solution: Break it into Packets.
+            <ul>
+                <li>Each packet is like a small envelope: contains sender address, receiver address, and order number.</li>
+                <li>Packets may even take different routes but get reassembled at the end.</li>
+            </ul>
+        </li>
+        <li>Rulebook that manages this method = TCP/IP Protocol.</li>
+    </ul>
+    <h3>IP Addresses</h3>
+    <ul>
+        <li><b>IPv4:</b> Old system → has 4.3 billion unique addresses (seemed big, but we ran out).
+            <ul>
+                <li>Example: 192.168.1.1</li>
+            </ul>
+        </li>
+        <li><b>IPv6:</b> New system → uncountably huge number of addresses (enough for every atom in the galaxy).
+            <ul>
+                <li>Example: 2001:0db8:85a3:0000:0000:8a2e:0370:7334</li>
+            </ul>
+        </li>
+        <img src="IPv4-vs-IPv6.webp" alt="ipv4andipv6" width="640" height="360">
+    </ul>
+    <h3>Public vs Private IP</h3>
+    <ul>
+        <li> <b>Public IP:</b>Like your house's main address. Globally unique. Given by your ISP.</li>
+        <li><b>Private IP:</b> Like room numbers in your house. Only make sense inside your local network.
+            <ul>
+                <li>Example: Your laptop has 192.168.1.100 at home, mine can have the same at my house, no conflict.</li>
+            </ul>
+        </li>
+        <li>NAT (Network Address Translation): Your home router translates private IPs into your one public IP.</li>
+    </ul>
+    <img src="defrence-between-public-and-private-IP-address-768x644.png" alt="publicvsprivateip" width="640" height="360">
+    <h3>MAC Address</h3>
+    <ul>
+        
+        <li>Every device (wifi card, phone, printer) has a unique “serial number” called a MAC Address burned into it.</li>
+        <li>Example: 3C:22:FB:A3:B4:C5</li>
+        <li>Think of it as the fingerprint of your device.</li>
+        <li>IP = house address (changeable), MAC = fingerprint (permanent).</li>
+        <img src="MAC-Address.png" alt="Mac" width="640" height="360">
+    </ul>
+    <h3>Ports</h3>
+    <ul>
+        
+        <li>Computers run many programs at once → how to know which program gets the message?</li>
+        <li>Solution: <b> Port Numbers</b>.
+            <ul>
+                <li>Like extensions in an office phone.</li>
+                <li>IP tells you which building, Port tells you which room.</li>
+            </ul>
+        </li>
+        <li>Common Ports:
+            <ul>
+                <li>80 → Website (HTTP)</li>
+                <li>443 → Secure Website (HTTPS)</li>
+                <li>22 → Remote login (SSH)</li>
+                <li>27017 → MongoDB</li>
+            </ul>
+        </li>
+    </ul>
+    <h3>DNS (Domain Name System)</h3>
+    <ul>
+        
+        <li>Humans remember names, not numbers.</li>
+        <li>DNS = Internet's Phonebook. Converts names (google.com) to IPs.</li>
+        <ol>Process when you search google.com:
+            <li>Browser checks its local memory → maybe it already knows IP.</li>
+            <li>If not, it asks a DNS Resolver (usually ISP).</li>
+            <li>Resolver asks:
+                <ul>
+                    <li>Root Server: Where is .com?</li>
+                    <li>TLD Server (for .com): Where is google.com?</li>
+                    <li>Authoritative Server (Google's own): What's the IP of www.google.com?</li>
+                </ul>
+            </li>
+            <li>Answer (“142.250.x.x”) comes back to you.</li>
+            <li>Browser connects to that IP (over port 443 for HTTPS).</li>
+            <img src="dns.png" alt="dns" width="640" height="360">
+        </ol>
+    </ul>
+    <h3>The Internet in Real-Life Terms</h3>
+    <ul>
+        
+        <li> <b>IP</b> = Your house address.</li>
+        <li> <b>MAC</b> = Your fingerprint.</li>
+        <li> <b>Port</b> = The room number inside your house.</li>
+        <li><b>Router</b> = Post office that forwards letters.</li>
+        <li><b>Switch</b> = Reception desk in a building.</li>
+        <li><b>Packets</b> = Envelopes carrying your data message.</li>
+        <li><b>DNS</b> = Phonebook that converts names to addresses.</li>
+    </ul>
+    <h3>More References:</h3>
+    <iframe  src="https://www.youtube.com/embed/Sfzo4xm5eX8?si=44HbHEJk_6qzdh_U" title="YouTube video player"  allowfullscreen></iframe>
+</body>
+</html>

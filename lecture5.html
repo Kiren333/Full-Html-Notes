@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Media</title>
+</head>
+<body>
+    <a href="index.html">Basics of Internet</a> &nbsp;
+    <a href="lecture1.html">Starting with HTML</a> &nbsp;
+    <a href="lecture2.html">Nested Lists and Tables</a> &nbsp;
+    <a href="lecture3.html">File Path System</a> &nbsp;
+    <a href="lecture4.html">HTML Forms</a> 
+    <h1> Chapter - 6 <br> HTML Media: Embedding Videos, Audio, and More</h1>
+    <h2>Why HTML Media Matters</h2>
+    <ul>
+        <li>Webpages today deliver more than just text and images—they play music, show reels, host podcasts, and more.</li>
+        <li>Early web pages needed clunky plugins (like Flash), but now HTML5 lets us embed audio and video natively, across all modern browsers, using tags like &lt;video&gt; and &lt;audio&gt;.</li>
+    </ul>
+    <h3>The &lt;video&gt; Tag: Showing Videos on Your Page</h3>
+     <ul>
+        <li><h3>Basic Usage:</h3>
+          <ul>
+            <li><b>Example:</b> <br>
+            &lt;video controls autoplay&gt;  <br>
+               &nbsp; &lt;source src="3571264-uhd_3840_2160_30fps.mp4" type="video/mp4" &gt; <br>
+            &lt;/video&gt; <br>
+   
+            <video controls autoplay width="640" height="360"> 
+                <source src="3571264-uhd_3840_2160_30fps.mp4" type="video/mp4"  >
+            </video>
+            </li>
+            <li>This makes your video visible and usable, with play/pause and timeline by default.</li>
+          </ul>
+        </li>
+        <li><h3>Controlling Behavior:</h3>
+           <ul>
+              <li>width and height set the size:
+                 <ul>
+                     <li><b>Example:</b> <br>
+                    &lt;video controls autoplay&gt;  <br>
+               &nbsp; &lt;source src="3571264-uhd_3840_2160_30fps.mp4" type="video/mp4" width="640" height="360"&gt; <br>
+                 &lt;/video&gt;
+   
+                  </li>
+                 </ul>
+               
+              </li>
+              <li>autoplay starts video automatically (often needs muted for autoplay to work).</li>
+              <li>loop means replay over and over when finished.</li>
+              <li>poster is a thumbnail image before the video starts (like a YouTube thumbnail):
+                <ul>
+                    <li><b>Example:</b>
+                  &lt;video controls autoplay&gt;  <br>
+                  &nbsp; &lt;source src="3571264-uhd_3840_2160_30fps.mp4" type="video/mp4" width="640" height="360" poster="nature.jpg" &gt; <br>
+                 &lt;/video&gt;
+   
+                </li>
+                </ul>
+                
+              </li>
+           </ul>
+        </li>
+     </ul>
+     <h3>The &lt;audio&gt; Tag: Adding Sound to Your Page</h3>
+     <ul>
+        <li><h3>Basic Usage:</h3>
+        <ul>
+            <li><b>Example:</b> <br>
+                &lt;audio controls &gt; <br>
+                  &nbsp;  &lt;source src="deep-abstract-ambient_snowcap-401656.mp3" type="audio/mp3"&gt;<br>
+                &lt;/audio&gt;<br>
+                <audio controls >
+                    <source src="deep-abstract-ambient_snowcap-401656.mp3" type="">
+                </audio>
+                  </li>
+        </ul>
+       </li>
+        <li>Functional Player with Controls:
+            <ul>
+                <li>Add controls for a basic audio player in the browser.</li>
+                <li><b>Example:</b> <br>
+                &lt;audio controls &gt; <br>
+                  &nbsp;  &lt;source src="deep-abstract-ambient_snowcap-401656.mp3" type="audio/mp3"&gt; <br>
+                &lt;/audio&gt;
+                 </li>
+            </ul>
+        </li>
+        <li>Same key attributes work: autoplay, loop, muted, and preload (controls how soon the sound is downloaded).</li>
+     </ul>
+     <h3>Making Video and Audio Work for Everyone (Compatibility)</h3>
+     <ul>
+        <li>Not all browsers support all media formats!
+            <ul>
+                <li> <b>Chrome/Firefox:</b> prefer .webm</li>
+                <li> <b>Safari:</b> prefers .mp4</li>
+                 <li>Some support .ogg (older, open format)</li>
+            </ul>
+            
+        </li>
+        <li>Use multiple &lt;source&gt; elements inside your tag:
+            <ul>
+                <li>
+                    <b>Example:</b> <br>
+                    &lt;video controls&gt; <br>
+                     &nbsp; &lt;source src="clip.webm" type="video/webm"&gt; <br>
+                     &nbsp; &lt;source src="clip.mp4" type="video/mp4"&gt; <br>
+                     Sorry, your browser does not support embedded videos. <br>
+                   &lt;/video&gt;
+
+                </li>
+            </ul>
+            <li>The browser picks the first format it can play.</li>
+            <li>The fallback text appears if none are supported.</li>
+        </li>
+     </ul>
+     <h3>Accessibility: The <track> Element (Subtitles & Captions)</h3>
+     <ul>
+        <li> Add subtitles, captions, and descriptions for broader access:
+            <ul>
+                <li><b>Example:</b> <br>
+                &lt;video controls&gt; <br>
+                  &nbsp; &lt;source src="movie.mp4" type="video/mp4"&gt;<br>
+                  &nbsp; &lt;track src="captions_en.vtt" kind="captions" srclang="en" label="English"&gt; <br>
+                  &nbsp; &lt;track src="subs_es.vtt" kind="subtitles" srclang="es" label="Español" &gt; <br>
+                &lt;/video&gt;
+
+                
+                </li>
+            </ul>
+            <li>kind="captions" is for same-language dialogue and important sounds (for deaf/hard-of-hearing).</li>
+            <li>kind="subtitles" is translation for other languages.</li>
+        </li>
+     </ul>
+     <h3>Two Ways of Adding Video/Audio: Comparison</h3>
+     <img src="feature.png" alt="featues" width="640" height="360">
+     <h3>Handy Symbols (HTML Entities)</h3>
+     <ul>
+        <li> Display special symbols (like ©, ®, ™) without confusing browsers:
+            <ul>
+                <li>Copyright: &amp;copy; or &amp;#169;</li>
+                <li>Registered: &amp;reg;</li>
+                <li>Trademark: &amp;trade;</li>
+                <li>Less than: &amp;lt;</li>
+                <li>Greater than: &amp;gt;</li>
+                <li>Ampersand: &amp;amp;</li>
+                <li>Quote: &amp;quot;</li>
+                <li>Euro: &amp;euro;</li>
+            </ul>
+        </li>
+        <li>Why? If you try to write &lt; or &gt; directly, the browser thinks you're starting or ending an HTML tag. Entities show these as actual characters, not code.</li>
+     </ul>
+     <h3>More References:</h3>
+     <iframe  src="https://www.youtube.com/embed/NGYp1zCBthk?si=x27WuU-uCHFwqhAo" title="YouTube video player"  allowfullscreen></iframe>
+</body>
+</html>

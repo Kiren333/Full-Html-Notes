@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Path in HTML</title>
+</head>
+<body>
+  <a href="index.html">Basics of Internet</a> &nbsp;
+  <a href="lecture1.html">Starting with HTML</a> &nbsp;
+  <a href="lecture2.html">Nested Lists and Tables</a> &nbsp;
+  <a href="lecture4.html">HTML Forms</a> &nbsp;
+  <a href="lecture5.html">HTML Media</a>  
+ <h1> Chapter - 4 <br>
+     File Path System</h1>  
+  <h3>The Most Basic Truth</h3>
+  <p>A website is actually a bunch of files (HTML, CSS, images, etc.) organized in folders—not just one file. To make everything show up on a page, HTML needs precise instructions on where to find each file.</p>
+  <h3>Relative vs. Absolute Paths</h3>
+  <ol type="A">
+    <li><h3> Relative Paths (for Your Own Files)</h3>
+    <ul>
+        <li> <b>Meaning:</b> Directions are given based on where your current file is.</li>
+        <li><b>How It Works:</b>
+            <ul>
+                <li>Same folder: about.html</li>
+                <li>Inside a subfolder: images/logo.png</li>
+                <li>One folder up: ../images/logo.png</li>
+                
+            </ul>
+
+        </li>
+        <li><b>Example Project:</b> <br>
+          <img src="relfile.png" alt="relativepath">
+          <ul>
+            <li>From index.html to logo.png: images/logo.png</li>
+            <li>From pages/contact.html to logo.png: ../images/logo.png</li>
+          </ul>
+        </li>
+        <li>Rule: Use these for all links to your own files — so your site works everywhere, on any server, without editing links.</li>
+    </li>    
+    </ul>
+    <li><h3>Absolute Paths (for External Files)</h3></li>
+    <ul>
+        <li><b>Meaning:</b> Full internet address for something not on your site.</li>
+        <li><b>How It Works: </b>Starts with https:// or http://.</li>
+        <li><b>Example:</b> <br>
+        &lt;img src="https://upload.wikimedia.org/logo.png"&gt;</li>
+        <li><b>Rule:</b> Use only when linking outside your own website (fonts, images, other sites). Never use your computer's folders as image sources!</li>
+    </ul>
+  </ol>
+  <h3>Operating System Differences</h3>
+    <ul>
+        <li><b>Windows:</b> C:\Users\Name\Documents\file.txt (starts with a drive letter, uses backslashes)</li>
+        <li><b>Mac/Linux:</b> /Users/name/Documents/file.txt (starts with a slash, uses forward slashes)</li>
+        <li><b>In HTML, always use forward slashes / for compatibility.</b></li>
+    </ul>
+   <h2>HTML Boilerplate</h2> 
+    <h3>Why use Boilerplate?</h3>
+    <p>Browsers expect every web page to have a predictable, standard structure so they can display it correctly. The boilerplate tells browsers what rules to follow, what language the page is in, and helps make the website accessible and mobile-friendly.</p>
+     <h3>A Modern Boilerplate:</h3>
+     <img src="boilerplate.png" alt="boilerplatecode">
+     <ul>
+        <li> <b>Explained Simply:</b>
+            <ul>
+            <li> <b>&lt;!DOCTYPE html&gt;</b>: Says "I'm an HTML5 page!"</li>
+            <li><b>&lt;html lang="en"&gt;</b>: Page language is English</li>
+            <li><b>&lt;meta charset="UTF-8"&gt;</b>: Handles all special characters smoothly.</li>
+            <li><b>&lt;meta name="viewport"&gt;</b>: Makes the site look good on mobiles and desktops.</li>
+            <li><b>&lt;title&gt;</b>: Sets browser tab and search engine title.</li>
+            </ul>
+        </li>
+     </ul>
+     <h3>Multipage Website Basics</h3>
+     <ul>
+        <li>Make separate HTML files for each section (Home, About, Contact).</li>
+        <li>Use navigation links (<b>&lt;a href="about.html"&gt;About&lt;/a&gt;</b>) on every page so users can jump between them.</li>
+        <li>Keep the same headers and footers so every page looks like part of one website.</li>
+
+     </ul>
+     <h3>Grouping and Labeling Elements for Design</h3>
+     <ol>
+        <li><b>&lt;div&gt;</b>: Group Elements into Boxes
+            <ul>
+                <li>Use to wrap together sections, images, text, or anything you want to style or move together.</li>
+                <li>Think of it as putting related stuff in one big invisible box.</li>
+            </ul>
+        </li>
+        <li><b>class and id:</b> Naming and Targeting
+            <ul>
+                <li>class: Like a job title; many elements can use the same class for shared styling. <br>
+                    <b>&lt;div class="profile-card"&gt;&lt;/div&gt;</b></li>
+                <li>id: Like a unique Aadhaar number; only one per page, perfect for unique areas. <br>
+                    <b>&lt;div id="main-header"&gt;&lt;/div&gt;</b></li>
+            </ul>
+        </li>
+        <li><b>&lt;span&gt;</b>: Highlight Part of a Line
+            <ul>
+                <li>Wrap a word or two within a line for special styling—without breaking the paragraph.</li>
+                <li>Used like a highlighter for specific words in text. <br>
+                 <b>&lt;span class="important"&gt;very important&lt;/span&gt;</b></li>
+            </ul>
+        </li>
+     </ol>
+     <h3>HTML Semantic Layout Tags</h3>
+     <ul>
+        <li><b>&lt;header&gt;</b>: The top of the page or a section (logo, navigation).</li>
+        <li><b>&lt;footer&gt;</b>: Bottom (copyright, contact).</li>
+        <li><b>&lt;main&gt;</b>: Main content of the page (only one per page).</li>
+        <li>Use these to help browsers, search engines, and screen readers understand your site.</li>
+     </ul>
+     <h3>Best Practices and "Why"</h3>
+     <ul>
+        <li><b>Always use relative paths for your own files:</b> works on other computers and servers.</li>
+        <li><b>Use the HTML boilerplate:</b> ensures every browser knows how to display your site correctly.</li>
+        <li> <b>Don't skip these steps!</b> It's all about making your website professional, reliable, and accessible for everyone.</li>
+     </ul>
+     <h3>More References:</h3>
+     <iframe  src="https://www.youtube.com/embed/k78lNSAB8VY?si=BD9-UCt94qBE7FFc" title="YouTube video player" allowfullscreen></iframe>
+</body>
+</html>
